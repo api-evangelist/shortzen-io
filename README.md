@@ -64,5 +64,139 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ShortZen is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://shortzen.io/
+ShortZen provides a URL shortener service with advanced link analytics, QR code generation, and the ability to edit links after they are shared. Users can track clicks by country, device, and time, and manage branded short links on free and paid plans. The platform emphasizes privacy, easy integration, and real‑time reporting for personal and business use.
+
+**Areas:** URL Shortener · Analytics · QR Codes · Branding · Free Plan
+
+## ShortZen on APIs.io
+
+Everything profiled for ShortZen is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/shortzen-io/](https://apis.io/providers/shortzen-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [ShortZen Analytics API](https://apis.io/apis/shortzen-io/shortzen-io-analytics-api/) — The Analytics API from ShortZen, for analytics.
+- [ShortZen Campaigns API](https://apis.io/apis/shortzen-io/shortzen-io-campaigns-api/) — The Campaigns API from ShortZen, for campaigns.
+- [ShortZen Conversions API](https://apis.io/apis/shortzen-io/shortzen-io-conversions-api/) — The Conversions API from ShortZen, for conversions.
+- [ShortZen Domains API](https://apis.io/apis/shortzen-io/shortzen-io-domains-api/) — The Domains API from ShortZen, for domains.
+- [ShortZen Folders API](https://apis.io/apis/shortzen-io/shortzen-io-folders-api/) — The Folders API from ShortZen, for folders.
+- [ShortZen Links API](https://apis.io/apis/shortzen-io/shortzen-io-links-api/) — The Links API from ShortZen, for links.
+- [ShortZen Tags API](https://apis.io/apis/shortzen-io/shortzen-io-tags-api/) — The Tags API from ShortZen, for tags.
+- [ShortZen Open API](https://apis.io/apis/shortzen-io/shortzen-io-open-api-api/) — The Open API API from ShortZen, for open api.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Shortzen Io Webhooks](https://apis.io/asyncapis/shortzen-io/shortzen-io-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ShortZen Agentic Access](https://apis.io/agentic-access/shortzen-io/shortzen-io-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Shortzen Io Context](https://apis.io/jsonld/shortzen-io/shortzen-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ShortZen API Rules](https://apis.io/rules/shortzen-io/shortzen-io-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ShortZen Authentication](https://apis.io/security/shortzen-io/shortzen-io-authentication/)
+- [ShortZen Domain Security](https://apis.io/security/shortzen-io/shortzen-io-domain-security/)
+- [ShortZen Trust Center](https://apis.io/security/shortzen-io/shortzen-io-trust-center/)
+- [ShortZen Vulnerability Disclosure](https://apis.io/security/shortzen-io/shortzen-io-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ShortZen Plans Pricing](https://apis.io/plans/shortzen-io/shortzen-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://shortzen.io/)
+- [Documentation](https://shortzen.io/guides)
+- [API reference](https://shortzen.io/developers/api)
+- [Pricing](https://shortzen.io/pricing)
+- [Changelog](https://shortzen.io/changelog)
+- [Security](https://shortzen.io/security)
+- [Compliance](https://shortzen.io/security)
+- [Terms of service](https://shortzen.io/legal/terms)
+- [Privacy policy](https://shortzen.io/legal/privacy)
+- [Status](https://shortzen.io/status)
+
+## API Evangelist rating
+
+**Kin Score 62.6** — strong · rubric 0.30.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.9 |
+| Contract quality | 60.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 45.2 |
+| Developer ergonomics | 44.5 |
+| Access clarity | 71.9 |
+
+**Agent readiness 68.5** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/shortzen-io/](https://apis.io/providers/shortzen-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ShortZen: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/shortzen-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
